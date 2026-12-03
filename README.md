@@ -1,7 +1,7 @@
 # Showroom
 
 > [!WARNING]
-> **This gem is no longer maintained.** It depends on Shopify storefront behavior that can change without notice. Existing releases remain available, but fixes and compatibility updates are not planned.
+> **This gem is no longer maintained.** Shopify removed the legacy storefront endpoints Showroom relies on, so the gem no longer works with current Shopify storefronts. Existing releases remain available, but fixes and compatibility updates are not planned.
 
 A Ruby gem wrapping Shopify's public, unauthenticated JSON endpoints — no app, no token, no session required.
 
